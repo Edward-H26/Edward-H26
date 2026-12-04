@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img width="100%" alt="Qiran Hu, Research Assistant. Developing 3D and 4D generation models, building world models for embodied agents, advancing multimodal continual learning, deploying agentic workflows in production." src="assets/hero-dark.svg" />
+  <img width="100%" alt="Qiran Hu, M.S. Student at Columbia University. Developing 3D and 4D generation models, building world models for embodied agents, advancing multimodal continual learning, deploying agentic workflows in production." src="assets/hero-dark.svg" />
 </picture>
 
 <!-- links:start -->
@@ -21,10 +21,10 @@
     I am a current M.S. student in <strong><a href="https://www.engineering.columbia.edu/">Fu Foundation School of Engineering and Applied Science</a></strong> at <strong><a href="https://www.columbia.edu/">Columbia University</a></strong>.
   </p>
   <p>
-    I am a research assistant in the <strong><a href="https://vision.ischool.illinois.edu/people/">Computer Vision and Machine Learning Group</a></strong> at <strong><a href="https://www.illinois.edu/">University of Illinois Urbana-Champaign</a></strong>. I am also affiliated with the <strong><a href="https://www.ncsa.illinois.edu/">National Center for Supercomputing Applications</a></strong> and <strong><a href="https://nairrpilot.org/">National Artificial Intelligence Research Resource Pilot</a></strong>.
+    I am a Research Intern at <strong><a href="https://research.ibm.com/">IBM Research</a></strong>, advised by Dr. Dhaval Patel.
   </p>
   <p>
-    Previously, I received my B.S. in Data Science and Information Science with minors in Computer Science and Statistics at <strong><a href="https://www.illinois.edu/">University of Illinois Urbana-Champaign</a></strong>.
+    Previously, I received my B.S. in Data Science and Information Science with minors in Computer Science and Statistics at <strong><a href="https://www.illinois.edu/">University of Illinois Urbana-Champaign</a></strong>, where I was an undergraduate research assistant in the <strong><a href="https://vision.ischool.illinois.edu/people/">Computer Vision and Machine Learning Group</a></strong>, affiliated with the <strong><a href="https://www.ncsa.illinois.edu/">National Center for Supercomputing Applications</a></strong> and <strong><a href="https://nairrpilot.org/">National Artificial Intelligence Research Resource Pilot</a></strong>.
   </p>
   <p>
     I am an applied AI researcher and full-stack software engineer creating new ways for people to interact with AI. I push the frontier of agentic experiences through rapid internal experiments. My research spans recursive self-evolving multi-agent orchestration, dynamic context engineering for long-term memory, 3D-aware generative modeling, multimodal reasoning, and the next generation of human-AI interfaces.
@@ -50,7 +50,7 @@
 <td valign="top">
 <b><a href="https://arxiv.org/abs/2606.31204">AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation</a></b><br/>
 Eric Ji, <b>Qiran Hu</b>, Wufei Ma, Sarthak Jain, Yingying Li, Minh N. Do, Yaoyao Liu<br/>
-<i>European Conference on Computer Vision (<b>ECCV</b>) 2026</i><br/><br/>
+<i>European Conference on Computer Vision (<b>ECCV</b>) 2026 (Poster)</i><br/><br/>
 <a href="https://arxiv.org/abs/2606.31204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-arxiv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-arxiv-light.svg" /><img height="36" alt="arXiv" src="assets/paper-link-arxiv-dark.svg" /></picture></a>
 <a href="https://ac3s.cvmlgroup.web.illinois.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-code-light.svg" /><img height="36" alt="Code" src="assets/paper-link-code-dark.svg" /></picture></a>
 <a href="https://youtu.be/3jOJaT2a8iQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-video-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-video-light.svg" /><img height="36" alt="Video" src="assets/paper-link-video-dark.svg" /></picture></a>
@@ -72,10 +72,25 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 </td>
 </tr>
 </table>
+
+<table width="100%">
+<tr>
+<td width="400" valign="top"><a href="https://arxiv.org/abs/2607.15094"><img src="assets/papers/alphawise.svg" width="400" alt="AlphaWiSE: an archive of audio, image, and text events grows over seven phases. Queried after phase 7 with a phase-2 guitar clip, sequential fine-tuning and a fixed 0.5 blend return the wrong photo and note, while AlphaWiSE, which composes two checkpoints with one coefficient per tensor, returns the guitar and keeps the three modalities together in the shared embedding space"/></a></td>
+<td valign="top">
+<b><a href="https://arxiv.org/abs/2607.15094">AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning</a></b><br/>
+Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
+<i>Transactions on Machine Learning Research (<b>TMLR</b>) 2026</i><br/><br/>
+<a href="https://arxiv.org/abs/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-arxiv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-arxiv-light.svg" /><img height="36" alt="arXiv" src="assets/paper-link-arxiv-dark.svg" /></picture></a>
+<a href="https://github.com/cvml-illinois/AlphaWiSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-code-light.svg" /><img height="36" alt="Code" src="assets/paper-link-code-dark.svg" /></picture></a>
+<a href="https://arxiv.org/bibtex/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
+</td>
+</tr>
+</table>
 <!-- featured-paper:end -->
 
 ## News
 
+- **[November 2026]** Our paper [AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning](https://arxiv.org/abs/2607.15094) is accepted to [Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/).
 - **[September 2026]** I am honored to join [IBM Research](https://research.ibm.com/) as a Research Intern advised by Dr. Dhaval Patel to work on Causal Diagnosis and Intervention Evaluation for [AssetOpsBench](https://github.com/IBM/AssetOpsBench).
 - **[September 2026]** I am honored to present our poster [AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation](https://arxiv.org/abs/2606.31204) at the [European Conference on Computer Vision (ECCV) 2026](https://eccv.ecva.net/Conferences/2026) in [Malmö, Sweden](https://eccv.ecva.net/Conferences/2026/Venues), ExHall #107 on September 12.
 - **[August 2026]** Our paper [REVA: Reusable Evidence View Aggregation for Context-Efficient RAG Serving](https://arxiv.org/abs/2609.11209) is accepted to the [IEEE International Conference on Data Mining (ICDM) 2026](https://www.datamining.org/).
@@ -89,7 +104,7 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 
 <p align="center">Click the preview to walk the island: scroll to move, look sideways with the arrow keys. Built with React and three.js.</p>
 
-## Papers
+## Publications
 
 <!-- papers:start -->
 <table width="100%">
@@ -98,7 +113,7 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 <td valign="top">
 <b><a href="https://arxiv.org/abs/2606.31204">AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation</a></b><br/>
 Eric Ji, <b>Qiran Hu</b>, Wufei Ma, Sarthak Jain, Yingying Li, Minh N. Do, Yaoyao Liu<br/>
-<i>European Conference on Computer Vision (<b>ECCV</b>) 2026</i><br/><br/>
+<i>European Conference on Computer Vision (<b>ECCV</b>) 2026 (Poster)</i><br/><br/>
 <a href="https://arxiv.org/abs/2606.31204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-arxiv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-arxiv-light.svg" /><img height="36" alt="arXiv" src="assets/paper-link-arxiv-dark.svg" /></picture></a>
 <a href="https://ac3s.cvmlgroup.web.illinois.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-code-light.svg" /><img height="36" alt="Code" src="assets/paper-link-code-dark.svg" /></picture></a>
 <a href="https://youtu.be/3jOJaT2a8iQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-video-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-video-light.svg" /><img height="36" alt="Video" src="assets/paper-link-video-dark.svg" /></picture></a>
@@ -117,6 +132,31 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 <a href="https://arxiv.org/abs/2609.11209"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-arxiv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-arxiv-light.svg" /><img height="36" alt="arXiv" src="assets/paper-link-arxiv-dark.svg" /></picture></a>
 <a href="https://github.com/UIUC-MLSys/REVA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-code-light.svg" /><img height="36" alt="Code" src="assets/paper-link-code-dark.svg" /></picture></a>
 <a href="https://arxiv.org/bibtex/2609.11209"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="300" valign="top"><a href="https://arxiv.org/abs/2607.15094"><img src="assets/papers/alphawise.svg" width="300" alt="AlphaWiSE: an archive of audio, image, and text events grows over seven phases. Queried after phase 7 with a phase-2 guitar clip, sequential fine-tuning and a fixed 0.5 blend return the wrong photo and note, while AlphaWiSE, which composes two checkpoints with one coefficient per tensor, returns the guitar and keeps the three modalities together in the shared embedding space"/></a></td>
+<td valign="top">
+<b><a href="https://arxiv.org/abs/2607.15094">AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning</a></b><br/>
+Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
+<i>Transactions on Machine Learning Research (<b>TMLR</b>) 2026</i><br/><br/>
+<a href="https://arxiv.org/abs/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-arxiv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-arxiv-light.svg" /><img height="36" alt="arXiv" src="assets/paper-link-arxiv-dark.svg" /></picture></a>
+<a href="https://github.com/cvml-illinois/AlphaWiSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-code-light.svg" /><img height="36" alt="Code" src="assets/paper-link-code-dark.svg" /></picture></a>
+<a href="https://arxiv.org/bibtex/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="300" valign="top"><img src="assets/papers/causaldiagnosis.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
+<td valign="top">
+<b>CausalDiagnosis: An Industrial Gym Environment for Causal Diagnosis and Intervention Evaluation</b><br/>
+<b>Qiran Hu</b>, Peter Chen, Minghao Liu, Antony W. Zhuang, Xinmian Sun, Dhaval Patel<br/>
+<i>Under review</i>
 </td>
 </tr>
 </table>
@@ -147,19 +187,8 @@ Tuan Nguyen, <b>Qiran Hu</b>, Dibyadeep Saha, Banruo Liu, Khoa D. Doan, Kok-Seng
 <tr>
 <td width="300" valign="top"><img src="assets/papers/aisim.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
 <td valign="top">
-<b>AISim: Using LLM-Simulation as Epistemic Scaffolds for Early Stage Qualitative Research Design</b><br/>
+<b>Rehearsim: LLM-Simulated Participants as Inspectable Material for Early Interview-Protocol Design</b><br/>
 Hangyue Zhang, <b>Qiran Hu</b>, Ziyi Zhang, Hyanghee Park, Yun Huang<br/>
-<i>Under review</i>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="300" valign="top"><img src="assets/papers/alphawise.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
-<td valign="top">
-<b>AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning</b><br/>
-Sarthak Jain, <b>Qiran Hu</b>, Zhen Zhu, Yaoyao Liu<br/>
 <i>Under review</i>
 </td>
 </tr>
@@ -172,9 +201,9 @@ Sarthak Jain, <b>Qiran Hu</b>, Zhen Zhu, Yaoyao Liu<br/>
 **Undergraduate Research Assistant (Advisor: Prof. Yaoyao Liu)**<br/>
 _Champaign, IL · 2025.05 - 2026.08_
 
-- Proposed adaptive conditioning methods for 3D-aware synthetic data generation to enhance world model understanding and embodied agent performance in interactive simulations with geometry-conditioned diffusion approaches, reducing FID by 32.8% on ImageNet and improving pose accuracy by 4.2x on PASCAL3D+.
-- Scaled foundation-model training through distributed methods across TB-level datasets on National Center for Supercomputing Applications (NCSA) HPC clusters to enforce multi-view consistency with 4-bit NF4 quantization and custom CUDA kernels, decreasing FID by 18.3% on AC3S-50 and reducing generation latency by 78.7% at p95.
-- Implemented camera-controlled novel view synthesis for video generation pipelines to advance real-time perception for SLAM, visual odometry, and 3D reconstruction, decreasing LPIPS by 21.0% on GSO and FV4D by 52.0% on OmniObject3D compared to SV4D 2.0.
+- Proposed AC3S (**ECCV 2026**), an adaptive conditioning method that prevents ControlNet over-conditioning in 3D-aware synthetic data generation across 1,000,000 images, to enhance world model understanding and embodied agent performance, reducing FID by 32.8% on ImageNet and improving pose accuracy by 4.2x on PASCAL3D+ over 3D-DST.
+- Scaled distributed foundation model training across TB-level datasets on **National Center for Supercomputing Applications (NCSA)** HPC clusters with 4-bit NF4 quantization, custom CUDA kernels, and multi-agent prompt generation, reducing generation latency by 78.7% at p95 and saving 66.6% in GPU-hours over single-agent prompting.
+- Designed SV4D 3.0, a single-step 3D-aware diffusion model for camera-controlled novel view synthesis in 4D video generation, to advance real-time perception for SLAM, visual odometry, and 3D reconstruction, decreasing LPIPS by 21.0% on GSO and lowering FV4D by 52.0% on OmniObject3D against SV4D 2.0.
 
 [![Lab](assets/badges/lab-page.svg)](https://vision.ischool.illinois.edu/people/)
 
@@ -182,9 +211,9 @@ _Champaign, IL · 2025.05 - 2026.08_
 **Undergraduate Research Assistant (Advisor: Prof. Yaoyao Liu)**<br/>
 _Champaign, IL · 2026.02 - 2026.08_
 
-- Selected for NVIDIA Academic Grant Program Award, AMD University Program, and Lambda Research Grant to streamline class-incremental learning in multimodal foundation models across audio, image, and text without catastrophic forgetting or cross-modal alignment drift, increasing audio-to-text R@1 by 27.6% on AudioSet and raising last-task accuracy by 40.9% on UrbanSound8K.
-- Implemented post-hoc tensor-level weight interpolation for multimodal retrieval on National Artificial Intelligence Research Resource (NAIRR) HPC clusters, minimizing trainable parameters from 182M to 499 sigmoid-parameterized coefficients and decreasing training time by 90.2% compared to LwF.
-- Optimized checkpoint fusion pipelines to compose frozen checkpoints into one deployable model without additional inference latency, retaining 99.6% of audio-to-text R@1 after shrinking the exemplar memory by 90.0% and enhancing last-task accuracy by 10.9% on CIFAR-100.
+- Selected for the **NVIDIA Academic Grant Program Award**, **AMD University Program**, and **Lambda Research Grant** to develop AlphaWiSE (**TMLR 2026**), a class-incremental learning method for multimodal foundation models, increasing audio-to-text R@1 by 27.6% over sequential fine-tuning on AudioSet and raising last-task accuracy by 40.9% over EWC on UrbanSound8K.
+- Implemented post-hoc tensor-level weight interpolation on **National Artificial Intelligence Research Resource (NAIRR)** HPC clusters to fuse two trained checkpoints through one learned coefficient per parameter tensor, minimizing trainable parameters by 365,000x and decreasing training time by 90.2% compared to LwF.
+- Optimized checkpoint fusion pipelines to compose frozen checkpoints into one deployable model without additional inference latency, retaining 99.6% of audio-to-text R@1 after shrinking the exemplar memory by 90.0% and enhancing last-task accuracy by 10.9% over MagMax on CIFAR-100.
 
 [![NVIDIA Grant](assets/badges/nvidia-grant.svg)](https://ischool.illinois.edu/news-events/news/2026/04/liu-receives-support-ai-project-through-nvidia-academic-grant-program)
 
@@ -192,9 +221,9 @@ _Champaign, IL · 2026.02 - 2026.08_
 **Undergraduate Research Assistant**<br/>
 _Champaign, IL · 2026.02 - 2026.06_
 
-- Designed attention-based scoring for post-retrieval context compression in retrieval-augmented generation (RAG) to reuse generator attention traces across queries and update scores offline, achieving a 91.6% cache hit rate and boosting F1 by 12.9% on HotpotQA.
-- Deployed reusable evidence views keyed to unique documents in order to scale compression cost with documents rather than query volume, improving F1 by 13.2% on Natural Questions and decreasing online compression overhead by 6.1x at under 40 ms per request.
-- Accelerated online serving to keep context compression off the GPU critical path, cutting compression latency by 99.3% compared to EXIT and 99.8% compared to FaviComp.
+- Designed REVA (**IEEE ICDM 2026**), a context compression method for retrieval-augmented generation (RAG) serving that enhances offline attention-trace mining, document-keyed score stores, and budgeted evidence views, achieving a 91.6% cache hit rate and boosting F1 by 12.9% over prefix truncation on HotpotQA.
+- Deployed reusable evidence views that compress each document once and serve every later query, in order to scale compression cost with documents rather than query volume, improving F1 by 13.2% over prefix truncation on Natural Questions while decreasing online compression overhead by 29.9x compared to Selective Context.
+- Accelerated online serving to keep context compression off the GPU critical path, cutting compression latency by 99.3% compared to EXIT and lowering serving latency to under 40 ms per request.
 
 [![IEEE ICDM 2026](assets/badges/icdm-2026.svg)](https://arxiv.org/abs/2609.11209)
 
@@ -204,9 +233,9 @@ _Champaign, IL · 2026.02 - 2026.06_
 **Research Intern (Advisor: Dr. Dhaval Patel)**<br/>
 _New York, NY · 2026.09 - Present_
 
-- Lead Model Context Protocol (MCP) server architecture for AssetOpsBench that serves failure-mode knowledge graphs, root-cause ranking, and intervention estimation to multi-turn tool-use large language model (LLM) agents via deterministic Neo4j queries with provenance, raising top-1 tool accuracy by 12.9% compared to per-server sub-agents and cutting standing tool context by 98.5%.
-- Design fault-diagnosis reinforcement learning (RL) environments on a hydraulic test rig with verifiable cost-aware rewards, priced observations, and reward-hacking checks for multi-step LLM agents, raising top-1 diagnosis accuracy by 42.6 percentage points compared to a Plan-Execute agent and eliminating 87.7% of model calls per episode.
-- Streamline the diagnosis environment into standard Gymnasium and OpenEnv training interfaces for RLVR post-training with GRPO on verl, minimizing per-episode inference latency by 52.7% across 47 recorded fault combinations and saving 47.5% in maintenance cost compared to a do-nothing policy.
+- Lead the AssetOpsBench Model Context Protocol (MCP) server architecture for industrial maintenance, which allows multi-turn tool-use large language model (LLM) agents to query failure-mode knowledge graphs, rank root causes, and estimate interventions, raising top-1 tool accuracy compared to per-server sub-agents and cutting standing tool context.
+- Construct real-time reinforcement learning (RL) environments with verifiable rewards, action costs, and reward-hacking checks, where LLM agents diagnose and repair hidden faults, raising top-1 diagnosis accuracy by 91.7% over a Plan-and-Execute agent and reducing model calls per episode by 94.0% compared to an Agents-as-Tools agent.
+- Streamline the environment into a Gymnasium interface for agent post-training across five layers with action costs, thinking time, downtime, repair rules, and deterioration, saving maintenance cost compared to a run-to-failure policy and narrowing the gap to an oracle policy.
 
 [![AssetOpsBench](assets/badges/assetopsbench.svg)](https://github.com/IBM/AssetOpsBench)
 
@@ -214,19 +243,19 @@ _New York, NY · 2026.09 - Present_
 **Technical Lead**<br/>
 _Champaign, IL · 2026.01 - 2026.08_
 
-- Led end-to-end agentic workflow deployments across MCP servers, sub-agents, and agent skills with multi-agent orchestration, permission-aware tool calling, and policy guardrails, accelerating product delivery by 4.0x and boosting overall task success by 17.9% on CL-bench.
-- Managed production operations for agentic workflows with logging, tracing, evaluation harnesses, and monthly iteration cycles for client stakeholders, reducing serving cost by 90.5% compared to GPT-4o and improving rule-application task success by 31.2% on CL-bench.
-- Integrated recursive self-evolving memory architecture across sessions with cost-aware model routing into enterprise agent workflows, saving 96.0% in token cost compared to GPT-5.1 and increasing procedural task success by 71.4% on CL-bench.
+- Led end-to-end deployment of agentic workflows that learn and replay procedures on recurring computer-use tasks with permission-aware tool calling and policy guardrails, accelerating recurring task execution by 17x over API-only execution and improving accuracy by 27.5% over Llama 3.1 70B Instruct on LongMemEval.
+- Managed production operations for agentic workflows with tracing, evaluation harnesses, and monthly iteration cycles for stakeholders, reducing per-task cost by 97.6% compared to Anthropic Computer Use and cutting monthly cost by 77.8%.
+- Integrated a recursive self-evolving memory architecture with temporal recency token pruning and cost-aware model routing into enterprise agent workflows, saving 79.5% in token usage on 15-step tasks and boosting accuracy by 24.3% over GPT-4o on LongBench v2.
 
 [![Website](assets/badges/website.svg)](https://miramemoria.com/)
 
 ### **Two by Two Learning Center**
-**Full Stack Developer**<br/>
+**Full-Stack Developer**<br/>
 _Champaign, IL · 2025.08 - 2025.12_
 
-- Launched NOODEIA, a multi-agent tutoring platform for K-12 students below grade level, to plan, critique, and monitor each user with long-horizon memory, boosting user confidence by 2.44x and increasing independence by 2.35x in counterbalanced within-subjects studies.
-- Implemented recursive self-evolving long-term memory on Neo4j to retrieve contextually relevant interactions, accelerating query speed by 3.6x compared to recency-biased FIFO memory on PostgreSQL and minimizing cross-session retrieval to 2.1 s.
-- Deployed complexity-aware model selection across planner, retrieval, solver, and critic stages to score each request and route it to the smallest capable model, eliminating 89.9% of monthly serving cost compared to GPT-4o and routing 75% of calls to lighter model tiers.
+- Deployed NOODEIA, a multi-agent tutoring platform that combines personalized planning, critique, and progress monitoring with long-horizon memory for K-12 students below grade level at two partner institutions, boosting user confidence by 2.44x and increasing independence by 2.35x over conventional tutoring in counterbalanced within-subjects studies.
+- Implemented persistent agent memory that spans semantic, episodic, and procedural memory on Neo4j to retrieve contextually relevant interactions, accelerating query speed by 3.6x compared to recency-biased FIFO memory on PostgreSQL and minimizing cross-session retrieval to 2.1 s.
+- Built complexity-aware model selection across planner, retrieval, solver, and critic stages to score each request and route it to the smallest capable model, eliminating 89.9% of monthly serving cost compared to GPT-4o and routing 75% of calls to lighter model tiers.
 
 [![Website](assets/badges/website.svg)](https://noodiea.onrender.com/)
 
@@ -234,27 +263,27 @@ _Champaign, IL · 2025.08 - 2025.12_
 **Data Analyst**<br/>
 _Champaign, IL · 2024.08 - 2024.12_
 
-- Built paired pre/post analytics pipelines over survey data from 9,935 incoming students, raising correct responses by 14.0% and decreasing ambiguous responses by 61.9%.
+- Implemented paired pre/post analytics pipelines that measure the effectiveness of each workshop and guide its revision from survey data on 9,935 incoming students, raising correct responses by 14.0% and decreasing ambiguous responses by 61.9%.
 - Conducted A/B tests on two consent scenarios to locate where misconceptions persisted after each workshop, increasing accuracy on consent comprehension by 19.5% and cutting persistent misconceptions by 41.6%.
-- Designed scenario-based learning modules for underrepresented subgroups, raising correct responses on bystander scenarios by 36.8% and narrowing the gap in correct-response rates between subgroups 5.6x.
+- Developed scenario-based learning modules for underrepresented subgroups to address persistent misconceptions, raising correct responses on bystander scenarios by 36.8% and narrowing the accuracy gap between subgroups by 5.6x.
 
 ## Research Projects
 
-### **Long-Form Video-Language and Audio-Visual Social Understanding**
+### **Video-Language Models for Social Understanding and Video Generation**
 **Undergraduate Research Assistant**<br/>
 _Champaign, IL · 2025.12 - 2026.05_
 
-- Proposed memory-efficient streaming video-language models with temporal transformer blocks for long-form video understanding beyond 30-minute sequences, boosting zero-shot accuracy by 17.4% and cutting peak memory by 58.2% compared to full-sequence attention.
-- Developed multimodal fusion pipelines to combine facial action units, body pose, and prosody through cross-modal attention and infer social intent and conversational role from raw recordings, achieving 89.1% accuracy on speaker-role classification over a 2,108-turn bootstrap.
-- Scaled end-to-end annotation pipelines for full-length clinical sessions with automatic transcription and labeling, processing recordings 1.4x to 1.7x faster than real time and increasing speaker-role inversion accuracy to 90.0%.
+- Developed an automated annotation pipeline to code each child interruption, clinician response, and outcome, cutting median timestamp error by 94.4% and raising transcription throughput by 2.5x.
+- Built a long-horizon video generation pipeline that turns dual-view therapy recordings into short synthetic teaching films, reducing review footage by 97.1% and extending generation length by 40x.
+- Evaluated first-frame, last-frame, and multi-reference conditioning to keep characters and scenes consistent in long-horizon video generation, raising appearance retention to 75.0% of films compared to separate-portrait references and limiting identity drift to 1.3% of footage.
 
-### **Multi-agent Research Synthesis Engine**
+### **Multi-Agent Deep Research System**
 **Undergraduate Research Assistant**<br/>
 _Champaign, IL · 2025.11 - 2026.05_
 
-- Orchestrated eight specialized agents across a 12-step workflow for literature synthesis to cover planning, retrieval, drafting, reflection, and safety review in a single loop with LLM-as-judge evaluation, scoring 0.955 overall and 0.925 on relevance, safety, and clarity.
-- Developed concurrent multi-source retrieval across Semantic Scholar and Tavily with production-grade fallback handling for API failures, cutting query latency from 8.2 s to 4.9 s, a 40.2% reduction.
-- Designed customized Model Context Protocol servers to centralize governed tool access behind unified interfaces over academic databases, code repositories, and document stores, cutting serving latency by 87.5%.
+- Designed a decentralized multi-agent system that coordinates eight specialized agents across planning, retrieval, drafting, verification, and safety review for cited literature synthesis, raising the overall judge score by 14.8% and boosting clarity by 21.3% over the baseline in LLM-as-a-judge evaluation on five weighted criteria.
+- Optimized the retrieval layer to improve parallel tool calling, reranking, and fault tolerance, cutting retrieval latency by 40.2% and raising answer relevance by 18.8%.
+- Implemented Chain-of-Verification and closed-set citation grounding to check every claim against retrieved sources, increasing factual accuracy by 24.1% and enhancing evidence quality by 11.1%.
 
 [![Project Page](assets/badges/project-page.svg)](https://salt-lab-human-ai-assignment-3-buildi-srcuistreamlit-app-zweknl.streamlit.app/)
 
@@ -262,9 +291,9 @@ _Champaign, IL · 2025.11 - 2026.05_
 **Undergraduate Research Assistant**<br/>
 _Champaign, IL · 2025.01 - 2025.08_
 
-- Proposed style transfer frameworks to maintain photorealistic results under highly abstract styles with VGG perceptual losses and edge-preserving constraints, improving SSIM by 77.0% and MS-SSIM by 49.0% compared to TensorFlow's NST.
-- Optimized multi-layer Gram matrix losses with adaptive layer weighting to suppress texture and chromatic artifacts, boosting SSIM by 4.4x and MS-SSIM by 6.4x compared to ChatGPT-4o.
-- Formulated Sobel edge and total variation losses to keep contours sharp and suppress high-frequency noise, decreasing LPIPS by 23.0% and DISTS by 17.0% compared to TensorFlow's NST.
+- Proposed a neural style transfer architecture that keeps photographs realistic under highly abstract styles with VGG perceptual losses and edge-preserving constraints, improving SSIM by 77.0% and raising MS-SSIM by 49.0% compared to TensorFlow's NST.
+- Optimized multi-layer Gram matrix losses with adaptive layer weighting to suppress texture and chromatic artifacts, boosting SSIM by 4.4x and increasing MS-SSIM by 6.4x compared to GPT-4o.
+- Formulated Sobel edge and total variation losses to keep contours sharp and suppress high-frequency noise, decreasing LPIPS by 23.0% and lowering DISTS by 17.0% compared to TensorFlow's NST.
 
 [![GitHub](assets/badges/github.svg)](https://github.com/Edward-H26/Realistic-Neural-Style-Transfer-Architecture)
 
@@ -272,11 +301,23 @@ _Champaign, IL · 2025.01 - 2025.08_
 **Undergraduate Research Assistant**<br/>
 _Champaign, IL · 2025.02 - 2025.06_
 
-- Deployed interactive R Shiny analytics platforms to surface anime popularity trends and market opportunities with live Jikan REST API data on 18,000 titles and predictive analysis on shinyapps.io.
-- Developed R data pipelines to fetch, clean, and store 18,000 anime titles from the Jikan REST API in SQLite, adding genre, studio, and producer fields for five interactive analysis and recommendation modules.
+- Deployed ASAP, an R Shiny platform on shinyapps.io that combines interactive visualization, preference-based recommendation, and predictive analysis over live Jikan REST API data to explore anime popularity trends and market opportunities, cutting API requests per title by 98.0% and narrowing recommendation candidates by 99.7%.
+- Developed R data pipelines to fetch 28,000 anime titles from the Jikan REST API into SQLite and clean them into 18,000 analysis-ready records with genre, studio, and producer fields, removing 35.7% of records as incomplete and reducing stored attributes by 50.0%.
 - Trained random forest models to predict anime scores from engagement features, decreasing test RMSE by 90.1% and raising R² by 3.7% compared to linear regression.
 
 [![GitHub](assets/badges/github.svg)](https://github.com/Edward-H26/Anime-Statistics-and-Analysis-Platform-ASAP)
+
+## Open-Source Software
+
+### **OnePromptClaudeCode**
+**Lead Developer**<br/>
+_Champaign, IL · 2026.03 - Present_
+
+- Maintain an MIT-licensed open-source agent harness that sets up the full plan, build, review, test, and ship workflow for agentic software development in one prompt, with 95 skills, 71 slash commands, 14 specialized agents, 4 hooks, and 10 MCP servers, eliminating 99.5% of environment initialization steps and expanding keyword auto-triggers by 2.3x.
+- Automate capability routing with a three-tier router that utilizes keyword matching, working memory, and model reasoning to match each prompt to skills and agents, cutting model reasoning latency by 92.7% and decreasing routing latency by 97.3% compared to traditional routing.
+- Improve runtime-level security controls for agent executions with four lifecycle hooks that enforce policies on every tool call, auto-deny destructive shell commands, and isolate file edits in a directory-scoped sandbox, cutting accidental destructive actions by 32.6%.
+
+[![GitHub](assets/badges/github.svg)](https://github.com/Edward-H26/OnePromptClaudeCode)
 
 ## Teaching
 
@@ -284,26 +325,14 @@ _Champaign, IL · 2025.02 - 2025.06_
 **Teaching Assistant**<br/>
 _Champaign, IL · 2023.08 - 2026.05_
 
-- Led weekly lab sections and office hours for in-person and online sessions, mentoring 1,200 students every semester and 7,200+ over six semesters for data science foundations in Python, statistical inference, data wrangling, and machine learning.
-- Authored DISCOVERY Guides on the course website to provide detailed explanations with applied Python and statistics walkthroughs, giving students a self-serve reference for every lab and homework.
-- Designed problem sets, exam questions, test suites, and autograder scripts to deliver instant, consistent feedback to 1,200 students every semester on Mastery Platform, cutting grading turnaround from days to minutes.
+- Led weekly lab sections and office hours for in-person and online sessions, mentoring 1,200 students every semester in data science foundations such as Python, statistical inference, data wrangling, and machine learning.
+- Authored DISCOVERY Guides on the course website to provide detailed explanations with applied Python and statistics walkthroughs, giving students a self-serve reference for every lab and homework. [discovery.cs.illinois.edu/guides](https://discovery.cs.illinois.edu/guides/)
+- Designed problem sets, exam questions, test suites, and autograder scripts to deliver instant, consistent feedback to 1,200 students every semester on Mastery Platform. [mastery.cs.illinois.edu](https://mastery.cs.illinois.edu/)
 
 [![Guides](assets/badges/guides.svg)](https://discovery.cs.illinois.edu/guides/)
 [![Mastery](assets/badges/mastery.svg)](https://mastery.cs.illinois.edu/)
 
-## Service
-
-### **OnePromptClaudeCode**
-**Lead Developer**<br/>
-_Champaign, IL · 2026.03 - Present_
-
-- Maintain an MIT-licensed open-source agent harness for agentic software development, packaging 95 skills, 71 slash commands, 14 specialized agents, 4 hooks, and 10 MCP servers into a one-prompt install that sets up the full plan, build, review, test, and ship workflow on a fresh machine, eliminating 99.5% of environment initialization steps.
-- Automate capability routing with a three-tier router that matches each prompt to the skills and agents it needs by keyword, then by session-memory recall, and only then by a 4.5 s model reasoning pass, to load only the matched capabilities and optimize tokens, latency, and cost on every turn, resolving keyword-matched prompts in 120 ms and decreasing routing latency by 97.3% compared to model-only routing.
-- Improve the security layer with four lifecycle hooks that screen every tool call before execution, auto-deny destructive shell commands, and confine edits to a directory-scoped sandbox, cutting accidental destructive actions by 32.6%.
-
-[![GitHub](assets/badges/github.svg)](https://github.com/Edward-H26/OnePromptClaudeCode)
-
-## Honors
+## Certifications
 
 - [Neo4j Certified Professional](https://graphacademy.neo4j.com/c/2e386da7-2b30-4575-9fd0-b0b0918a6fe0/)
 - [Neo4j Graph Data Science Certification](https://graphacademy.neo4j.com/c/6559f827-9dca-4199-bc9d-8be10fd74891/)
@@ -314,9 +343,8 @@ _Champaign, IL · 2026.03 - Present_
   <a href="https://www.engineering.columbia.edu/">
     <img src="assets/columbia-logo.jpeg" width="104" height="104" align="left" alt="Columbia University crown logo"/>
   </a>
-  <strong>Columbia University</strong>, New York, NY<br/>
+  <strong>Columbia University, Fu Foundation School of Engineering and Applied Science</strong>, New York, NY<br/>
   <strong>M.S. in Data Science</strong><br/>
-  Fu Foundation School of Engineering and Applied Science<br/>
   Courses: High Performance Machine Learning, Algorithms, Continual Learning and Memory Models, Computer Systems<br/>
   <em>2026.09 - Expected 2028.05</em>
 </p>
@@ -326,30 +354,28 @@ _Champaign, IL · 2026.03 - Present_
   <a href="https://www.illinois.edu/">
     <img src="assets/uiuc-logo.jpeg" width="104" height="104" align="left" alt="University of Illinois Urbana-Champaign Block I logo"/>
   </a>
-  <strong>University of Illinois Urbana-Champaign</strong>, Champaign, IL<br/>
-  <strong>B.S. in Data Science and Information Science</strong><br/>
-  Minors: Computer Science and Statistics<br/>
-  Siebel School of Computing and Data Science<br/>
+  <strong>University of Illinois Urbana-Champaign, Siebel School of Computing and Data Science</strong>, Champaign, IL<br/>
+  <strong>B.S. in Data Science and Information Science with minors in Computer Science and Statistics</strong><br/>
   Honors: Dean's List and James Scholar<br/>
   Courses: Applied Machine Learning, Generative AI for Human-AI Collaboration, Advanced AI Web-App Development, Graph Databases, Data Visualization, Computational Photography, Linear Algebra with Computational Applications<br/>
   <em>2022.08 - 2026.05</em>
 </p>
 <br clear="left"/>
 
-## Skills
+## Technical Skills
 
 <!-- skills:start -->
 **Programming Languages:** Python, C++, C, Rust, Go, Java, Swift, Kotlin, Ruby, R
 
 **AI/ML Frameworks:** PyTorch, CUDA, JAX, TensorFlow, Triton, TensorRT, vLLM, SGLang, NeMo, Megatron-LM, LangGraph, NCCL, GPU/TPU/CPU architecture
 
-**Foundation Model Training:** continual learning, synthetic data generation, distributed training, quantization, context compression, knowledge distillation, pre-training, post-training, reinforcement learning, RLHF, reward modeling, supervised fine-tuning (SFT), direct preference optimization (DPO), PPO, GRPO, RLAIF, RLVF, model alignment and instruction following, test-time training, token pruning, kernel optimization, LoRA, QLoRA, FSDP
+**Foundation Model Training:** continual learning, synthetic data generation, distributed training, quantization, context compression, knowledge distillation, pre-training, post-training, reinforcement learning, RLHF, reward modeling, supervised fine-tuning (SFT), direct preference optimization (DPO), PPO, GRPO, RLAIF, RLVR, model alignment and instruction following, test-time training, token pruning, kernel optimization, LoRA, QLoRA, FSDP
 
 **Computer Vision:** diffusion models, 3D/4D image and video generation, novel view synthesis, multi-view geometry consistency, 3D reconstruction, world models, depth estimation, visual-inertial odometry, SLAM, spatial intelligence, autoregressive models, flow matching, NeRFs, 3D Gaussian Splatting, OpenCV
 
 **Agentic AI:** multi-agent orchestration, tool calling, agent harness, long-horizon agent memory, context engineering, RAG, MCP, policy guardrails, sub-agent parallelization, prompt caching, computer-use agents, A2A
 
-**Full-stack Development:** TypeScript, JavaScript, React, Tailwind CSS, FastAPI, HTML5, Vue, Angular
+**Full-Stack Development:** TypeScript, JavaScript, React, Tailwind CSS, FastAPI, HTML5, Vue, Angular
 
 **Databases and Infrastructure:** PostgreSQL, Neo4j, MongoDB, Kafka, Docker, Kubernetes, CI/CD, cloud platforms (AWS, GCP, Azure)
 

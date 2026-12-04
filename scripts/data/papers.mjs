@@ -7,7 +7,7 @@
 /**
  * @typedef {{ label: string, url: string }} PaperLink
  * @typedef {{ badge: string, alt: string }} PaperThumbnail
- * @typedef {{ id: string, title: string, authors: string[], venue: string, thumbnail?: PaperThumbnail, links: PaperLink[] }} Paper
+ * @typedef {{ id: string, title: string, authors: string[], equalContribution?: string[], venue: string, thumbnail?: PaperThumbnail, links: PaperLink[] }} Paper
  */
 
 /** Venue text of a paper that has not been accepted yet; such papers get no primary link. */
@@ -19,7 +19,7 @@ export const PAPERS = [
     id: "ac3s",
     title: "AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation",
     authors: ["Eric Ji", "Qiran Hu", "Wufei Ma", "Sarthak Jain", "Yingying Li", "Minh N. Do", "Yaoyao Liu"],
-    venue: "European Conference on Computer Vision (ECCV) 2026",
+    venue: "European Conference on Computer Vision (ECCV) 2026 (Poster)",
     thumbnail: {
       badge: "ECCV",
       alt: "The AC3S pipeline: a CAD model rendered and turned into a canny edge prompt, a modulator that sets the ControlNet conditioning scale, a diffusion generator that returns a photo in the same 3D pose, and a multi-agent vision language model that composes the text prompt"
@@ -47,6 +47,30 @@ export const PAPERS = [
     ]
   },
   {
+    id: "alphawise",
+    title: "AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning",
+    authors: ["Sarthak Jain", "Qiran Hu", "Zhen Zhu", "Yaoyao Liu"],
+    equalContribution: ["Sarthak Jain", "Qiran Hu"],
+    venue: "Transactions on Machine Learning Research (TMLR) 2026",
+    thumbnail: {
+      badge: "TMLR",
+      alt: "AlphaWiSE: an archive of audio, image, and text events grows over seven phases. Queried after phase 7 with a phase-2 guitar clip, sequential fine-tuning and a fixed 0.5 blend return the wrong photo and note, while AlphaWiSE, which composes two checkpoints with one coefficient per tensor, returns the guitar and keeps the three modalities together in the shared embedding space"
+    },
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2607.15094" },
+      { label: "Code", url: "https://github.com/cvml-illinois/AlphaWiSE" },
+      { label: "BibTeX", url: "https://arxiv.org/bibtex/2607.15094" }
+    ]
+  },
+  {
+    id: "causaldiagnosis",
+    title: "CausalDiagnosis: An Industrial Gym Environment for Causal Diagnosis and Intervention Evaluation",
+    authors: ["Qiran Hu", "Peter Chen", "Minghao Liu", "Antony W. Zhuang", "Xinmian Sun", "Dhaval Patel"],
+    venue: UNDER_REVIEW,
+    thumbnail: { badge: UNDER_REVIEW, alt: "No public figure yet; this paper is under review" },
+    links: []
+  },
+  {
     id: "acdn",
     title: "ACDN: Agent-Aware Content Delivery Network",
     authors: ["Tuan Nguyen", "Qiran Hu", "Dibyadeep Saha", "Banruo Liu", "Khoa D. Doan", "Kok-Seng Wong", "Fan Lai"],
@@ -64,16 +88,8 @@ export const PAPERS = [
   },
   {
     id: "aisim",
-    title: "AISim: Using LLM-Simulation as Epistemic Scaffolds for Early Stage Qualitative Research Design",
+    title: "Rehearsim: LLM-Simulated Participants as Inspectable Material for Early Interview-Protocol Design",
     authors: ["Hangyue Zhang", "Qiran Hu", "Ziyi Zhang", "Hyanghee Park", "Yun Huang"],
-    venue: UNDER_REVIEW,
-    thumbnail: { badge: UNDER_REVIEW, alt: "No public figure yet; this paper is under review" },
-    links: []
-  },
-  {
-    id: "alphawise",
-    title: "AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning",
-    authors: ["Sarthak Jain", "Qiran Hu", "Zhen Zhu", "Yaoyao Liu"],
     venue: UNDER_REVIEW,
     thumbnail: { badge: UNDER_REVIEW, alt: "No public figure yet; this paper is under review" },
     links: []

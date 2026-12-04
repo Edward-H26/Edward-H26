@@ -30,8 +30,17 @@ function links() {
  */
 const venue = (text) => escapeXml(text).replace(/\(([A-Za-z]+)\)/, "(<b>$1</b>)")
 
-/** @param {import("./data/papers.mjs").Paper} paper */
-const authors = (paper) => paper.authors.map((author) => (author === PROFILE.name ? `<b>${escapeXml(author)}</b>` : escapeXml(author))).join(", ")
+/**
+ * The author list with his name in bold; equal contributors carry an asterisk and the key follows.
+ * @param {import("./data/papers.mjs").Paper} paper
+ */
+const authors = (paper) => {
+  const names = paper.authors.map((author) => {
+    const name = escapeXml(author) + (paper.equalContribution?.includes(author) ? "*" : "")
+    return author === PROFILE.name ? `<b>${name}</b>` : name
+  })
+  return names.join(", ") + (paper.equalContribution?.length ? " (*equal contribution)" : "")
+}
 
 /**
  * A paper entry: the thumbnail beside the title, authors, venue and link buttons, or text only for

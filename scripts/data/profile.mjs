@@ -5,7 +5,7 @@
 export const PROFILE = {
   name: "Qiran Hu",
   handle: "Edward-H26",
-  role: "Research Assistant",
+  role: "M.S. Student at Columbia University",
   taglines: ["Developing 3D and 4D generation models", "Building world models for embodied agents", "Advancing multimodal continual learning", "Deploying agentic workflows in production"]
 }
 

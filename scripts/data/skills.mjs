@@ -22,7 +22,7 @@ export const SKILL_CATEGORIES = {
     "PPO",
     "GRPO",
     "RLAIF",
-    "RLVF",
+    "RLVR",
     "model alignment and instruction following",
     "test-time training",
     "token pruning",
@@ -62,7 +62,7 @@ export const SKILL_CATEGORIES = {
     "computer-use agents",
     "A2A"
   ],
-  "Full-stack Development": ["TypeScript", "JavaScript", "React", "Tailwind CSS", "FastAPI", "HTML5", "Vue", "Angular"],
+  "Full-Stack Development": ["TypeScript", "JavaScript", "React", "Tailwind CSS", "FastAPI", "HTML5", "Vue", "Angular"],
   "Databases and Infrastructure": ["PostgreSQL", "Neo4j", "MongoDB", "Kafka", "Docker", "Kubernetes", "CI/CD", "cloud platforms (AWS, GCP, Azure)"],
   "Design and Other Tools": ["Figma", "Canva", "Adobe Creative Suite", "Microsoft Office Suite", "Unity"],
   Languages: ["Chinese (native)", "English (native)", "Spanish (limited working proficiency)"]
