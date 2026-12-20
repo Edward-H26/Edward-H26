@@ -43,29 +43,36 @@ const authors = (paper) => {
 }
 
 /**
- * A paper entry: the thumbnail beside the title, authors, venue and link buttons, or text only for
- * a paper without a thumbnail. The first https link is the primary one the title and thumbnail open.
+ * A paper row: the thumbnail beside the title, authors, venue and link buttons, or the text across both columns
+ * for a paper without a thumbnail. The first https link is the primary one the title and thumbnail open.
  * @param {import("./data/papers.mjs").Paper} paper
  * @param {number} width of the thumbnail column
  */
-function paperCard(paper, width) {
+function paperRow(paper, width) {
   const primary = paper.links.find((link) => /^https:/.test(link.url))?.url
   /** @param {string} inner */
   const wrap = (inner) => (primary ? `<a href="${primary}">${inner}</a>` : inner)
   const details = `<b>${wrap(escapeXml(paper.title))}</b><br/>\n${authors(paper)}<br/>\n<i>${venue(paper.venue)}</i>`
-  if (!paper.thumbnail) return `<p>${details}</p>`
+  if (!paper.thumbnail) return `<tr>\n<td colspan="2" valign="top">\n${details}\n</td>\n</tr>`
   const buttons = paper.links.length
     ? `<br/><br/>\n${paper.links.map((link) => `<a href="${escapeXml(link.url)}">${picture(paperButtonId(link.label), link.label, PAPER_BUTTON_HEIGHT)}</a>`).join("\n")}`
     : ""
-  return `<table width="100%">
-<tr>
+  return `<tr>
 <td width="${width}" valign="top">${wrap(`<img src="assets/papers/${paper.id}.svg" width="${width}" alt="${escapeXml(paper.thumbnail.alt)}"/>`)}</td>
 <td valign="top">
 ${details}${buttons}
 </td>
-</tr>
-</table>`
+</tr>`
 }
+
+/**
+ * Papers as the rows of one table. GitHub sizes a table to its content (width: max-content), so a table per paper
+ * came out narrower for a short title; the rows of one table share one width. Each row sits in its own tbody, so
+ * GitHub's stripe on every second row of a body does not grey every other paper.
+ * @param {import("./data/papers.mjs").Paper[]} papers
+ * @param {number} width of the thumbnail column
+ */
+export const paperTable = (papers, width) => `<table width="100%">\n${papers.map((paper) => `<tbody>\n${paperRow(paper, width)}\n</tbody>`).join("\n")}\n</table>`
 
 const ACCEPTED_PAPERS = PAPERS.filter((paper) => paper.venue !== UNDER_REVIEW)
 
@@ -84,8 +91,8 @@ export const SECTIONS = {
   links,
   views,
   skills,
-  "featured-paper": () => ACCEPTED_PAPERS.map((paper) => paperCard(paper, FEATURED_THUMBNAIL_WIDTH)).join("\n\n"),
-  papers: () => PAPERS.map((paper) => paperCard(paper, LIST_THUMBNAIL_WIDTH)).join("\n\n")
+  "featured-paper": () => paperTable(ACCEPTED_PAPERS, FEATURED_THUMBNAIL_WIDTH),
+  papers: () => paperTable(PAPERS, LIST_THUMBNAIL_WIDTH)
 }
 
 /**

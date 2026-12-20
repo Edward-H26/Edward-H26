@@ -45,6 +45,7 @@
 
 <!-- featured-paper:start -->
 <table width="100%">
+<tbody>
 <tr>
 <td width="400" valign="top"><a href="https://arxiv.org/abs/2606.31204"><img src="assets/papers/ac3s.svg" width="400" alt="The AC3S pipeline: a CAD model rendered and turned into a canny edge prompt, a modulator that sets the ControlNet conditioning scale, a diffusion generator that returns a photo in the same 3D pose, and a multi-agent vision language model that composes the text prompt"/></a></td>
 <td valign="top">
@@ -57,9 +58,8 @@ Eric Ji, <b>Qiran Hu</b>, Wufei Ma, Sarthak Jain, Yingying Li, Minh N. Do, Yaoya
 <a href="https://arxiv.org/bibtex/2606.31204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="400" valign="top"><a href="https://arxiv.org/abs/2609.11209"><img src="assets/papers/reva.svg" width="400" alt="The REVA system: past requests leave reusable word scores in a word-score store, and a new request materializes per-document views from them"/></a></td>
 <td valign="top">
@@ -71,9 +71,8 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 <a href="https://arxiv.org/bibtex/2609.11209"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="400" valign="top"><a href="https://arxiv.org/abs/2607.15094"><img src="assets/papers/alphawise.svg" width="400" alt="AlphaWiSE: an archive of audio, image, and text events grows over seven phases. Queried after phase 7 with a phase-2 guitar clip, sequential fine-tuning and a fixed 0.5 blend return the wrong photo and note, while AlphaWiSE, which composes two checkpoints with one coefficient per tensor, returns the guitar and keeps the three modalities together in the shared embedding space"/></a></td>
 <td valign="top">
@@ -85,6 +84,7 @@ Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
 <a href="https://arxiv.org/bibtex/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
+</tbody>
 </table>
 <!-- featured-paper:end -->
 
@@ -108,6 +108,7 @@ Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
 
 <!-- papers:start -->
 <table width="100%">
+<tbody>
 <tr>
 <td width="300" valign="top"><a href="https://arxiv.org/abs/2606.31204"><img src="assets/papers/ac3s.svg" width="300" alt="The AC3S pipeline: a CAD model rendered and turned into a canny edge prompt, a modulator that sets the ControlNet conditioning scale, a diffusion generator that returns a photo in the same 3D pose, and a multi-agent vision language model that composes the text prompt"/></a></td>
 <td valign="top">
@@ -120,9 +121,8 @@ Eric Ji, <b>Qiran Hu</b>, Wufei Ma, Sarthak Jain, Yingying Li, Minh N. Do, Yaoya
 <a href="https://arxiv.org/bibtex/2606.31204"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><a href="https://arxiv.org/abs/2609.11209"><img src="assets/papers/reva.svg" width="300" alt="The REVA system: past requests leave reusable word scores in a word-score store, and a new request materializes per-document views from them"/></a></td>
 <td valign="top">
@@ -134,9 +134,8 @@ Tuan Nguyen, <b>Qiran Hu</b>, Banruo Liu, Khoa D. Doan, Kok-Seng Wong, Fan Lai<b
 <a href="https://arxiv.org/bibtex/2609.11209"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><a href="https://arxiv.org/abs/2607.15094"><img src="assets/papers/alphawise.svg" width="300" alt="AlphaWiSE: an archive of audio, image, and text events grows over seven phases. Queried after phase 7 with a phase-2 guitar clip, sequential fine-tuning and a fixed 0.5 blend return the wrong photo and note, while AlphaWiSE, which composes two checkpoints with one coefficient per tensor, returns the guitar and keeps the three modalities together in the shared embedding space"/></a></td>
 <td valign="top">
@@ -148,9 +147,8 @@ Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
 <a href="https://arxiv.org/bibtex/2607.15094"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-link-bibtex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/paper-link-bibtex-light.svg" /><img height="36" alt="BibTeX" src="assets/paper-link-bibtex-dark.svg" /></picture></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><img src="assets/papers/causaldiagnosis.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
 <td valign="top">
@@ -159,9 +157,8 @@ Sarthak Jain*, <b>Qiran Hu*</b>, Zhen Zhu, Yaoyao Liu (*equal contribution)<br/>
 <i>Under review</i>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><img src="assets/papers/acdn.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
 <td valign="top">
@@ -170,9 +167,8 @@ Tuan Nguyen, <b>Qiran Hu</b>, Dibyadeep Saha, Banruo Liu, Khoa D. Doan, Kok-Seng
 <i>Under review</i>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><img src="assets/papers/sv4d.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
 <td valign="top">
@@ -181,9 +177,8 @@ Tuan Nguyen, <b>Qiran Hu</b>, Dibyadeep Saha, Banruo Liu, Khoa D. Doan, Kok-Seng
 <i>Under review</i>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</tbody>
+<tbody>
 <tr>
 <td width="300" valign="top"><img src="assets/papers/aisim.svg" width="300" alt="No public figure yet; this paper is under review"/></td>
 <td valign="top">
@@ -192,6 +187,7 @@ Hangyue Zhang, <b>Qiran Hu</b>, Ziyi Zhang, Hyanghee Park, Yun Huang<br/>
 <i>Under review</i>
 </td>
 </tr>
+</tbody>
 </table>
 <!-- papers:end -->
 
@@ -207,13 +203,13 @@ _Champaign, IL · 2025.05 - 2026.08_
 
 [![Lab](assets/badges/lab-page.svg)](https://vision.ischool.illinois.edu/people/)
 
-### **Multi-modal Generative Models for Continual Learning**
-**Undergraduate Research Assistant (Advisor: Prof. Yaoyao Liu)**<br/>
-_Champaign, IL · 2026.02 - 2026.08_
+### **Multi-modal Generative Models for Large-scale Continual Learning**
+**Research Assistant (Advisor: Prof. Yaoyao Liu)**<br/>
+_Champaign, IL · 2026.02 - Present_
 
-- Selected for the **NVIDIA Academic Grant Program Award**, **AMD University Program**, and **Lambda Research Grant** to develop AlphaWiSE (**TMLR 2026**), a class-incremental learning method for multimodal foundation models, increasing audio-to-text R@1 by 27.6% over sequential fine-tuning on AudioSet and raising last-task accuracy by 40.9% over EWC on UrbanSound8K.
-- Implemented post-hoc tensor-level weight interpolation on **National Artificial Intelligence Research Resource (NAIRR)** HPC clusters to fuse two trained checkpoints through one learned coefficient per parameter tensor, minimizing trainable parameters by 365,000x and decreasing training time by 90.2% compared to LwF.
-- Optimized checkpoint fusion pipelines to compose frozen checkpoints into one deployable model without additional inference latency, retaining 99.6% of audio-to-text R@1 after shrinking the exemplar memory by 90.0% and enhancing last-task accuracy by 10.9% over MagMax on CIFAR-100.
+- Selected for the **NVIDIA Academic Grant Program Award**, **Amazon Research Awards**, **AMD University Program**, and **Lambda Research Grant** to develop AlphaWiSE (**TMLR 2026**), a class-incremental learning method for multimodal foundation models, increasing audio-to-text R@1 by 27.6% over sequential fine-tuning on AudioSet and raising last-task accuracy by 40.9% over EWC on UrbanSound8K.
+- Implement post-hoc tensor-level weight interpolation on **National Artificial Intelligence Research Resource (NAIRR)** HPC clusters to fuse two trained checkpoints through one learned coefficient per parameter tensor, minimizing trainable parameters by 365,000x and decreasing training time by 90.2% compared to LwF.
+- Optimize checkpoint fusion pipelines to compose frozen checkpoints into one deployable model without additional inference latency, retaining 99.6% of audio-to-text R@1 after shrinking the exemplar memory by 90.0% and enhancing last-task accuracy by 10.9% over MagMax on CIFAR-100.
 
 [![NVIDIA Grant](assets/badges/nvidia-grant.svg)](https://ischool.illinois.edu/news-events/news/2026/04/liu-receives-support-ai-project-through-nvidia-academic-grant-program)
 

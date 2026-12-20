@@ -2,10 +2,10 @@ import assert from "node:assert/strict"
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs"
 import path from "node:path"
 import { describe, it } from "node:test"
-import { LINKS, PAPERS, PAPER_BUTTONS, PROFILE, SKILL_ROWS, paperButtonId } from "./data/index.mjs"
+import { LINKS, PAPERS, PAPER_BUTTONS, PROFILE, SKILL_ROWS, UNDER_REVIEW, paperButtonId } from "./data/index.mjs"
 import { allTimeSummary, codeSummary, commitsByRepository, computeStreaks, summarize, topLanguages, weeklyGrid } from "./github/index.mjs"
 import { ASSETS_DIR, FIGURES_DIR, FIXTURE_PATH, README_PATH, ROOT } from "./paths.mjs"
-import { renderReadme } from "./readme.mjs"
+import { paperTable, renderReadme } from "./readme.mjs"
 import { renderDynamicAssets } from "./render-dynamic.mjs"
 import { renderStaticAssets } from "./render-static.mjs"
 import { THEMES, escapeXml } from "./svg.mjs"
@@ -98,6 +98,29 @@ describe("static assets", () => {
       }
     }
     for (const label of PAPER_BUTTONS) assert.ok(files[`${paperButtonId(label)}-dark.svg`].includes(escapeXml(label)))
+  })
+
+  it("puts each paper block into one table, one row per paper, so every row has the table's width", () => {
+    const readme = readFileSync(README_PATH, "utf8")
+    const accepted = PAPERS.filter((paper) => paper.venue !== UNDER_REVIEW)
+    for (const [name, papers] of [
+      ["featured-paper", accepted],
+      ["papers", PAPERS]
+    ]) {
+      const block = readme.match(new RegExp(`<!-- ${name}:start -->\\n([\\s\\S]*?)\\n<!-- ${name}:end -->`))[1]
+      assert.equal((block.match(/<table\b/g) ?? []).length, 1, `${name} holds one table`)
+      assert.equal((block.match(/<tr>/g) ?? []).length, papers.length, `${name} has a row per paper`)
+      // GitHub greys every second row of a tbody, so each paper gets its own.
+      assert.equal((block.match(/<tbody>/g) ?? []).length, papers.length, `${name} has a tbody per paper`)
+      assert.ok(!/\n\s*\n/.test(block), `${name} has a blank line, which would end the HTML block in Markdown`)
+    }
+    const [withFigure] = PAPERS.filter((paper) => paper.thumbnail)
+    const textOnly = { ...withFigure, id: "text-only", thumbnail: undefined }
+    const table = paperTable([withFigure, textOnly], 300)
+    assertWellFormed(table, "paper table")
+    assert.equal((table.match(/<tr>/g) ?? []).length, 2)
+    assert.equal((table.match(/<td colspan="2"/g) ?? []).length, 1, "a paper without a thumbnail spans both columns")
+    assert.ok(!table.includes("assets/papers/text-only"))
   })
 
   it("differs between dark and light and is deterministic", () => {
