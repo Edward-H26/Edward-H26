@@ -11,8 +11,8 @@ import { FIGURES_DIR } from "../paths.mjs"
 import { THEMES, escapeXml, linearGradient, svgDocument, textWidth } from "../svg.mjs"
 
 const WIDTH = 600
-// normalize-paper-figures.py places every figure on one 16:9 canvas with a white band on top for
-// the badge, so this frame matches the file exactly and the keycap sits in that band.
+// normalize-paper-figures.py places every figure on one 16:9 canvas and keeps its ink clear of the
+// badge, so this frame matches the file exactly and the keycap sits on white.
 const HEIGHT = 338
 const BADGE_HEIGHT = 34
 const BADGE_FONT_SIZE = 17
