@@ -52,7 +52,7 @@ scripts/color.mjs              hex colour shading and mixing
 scripts/numbers.mjs            number formatting for labels
 scripts/paths.mjs              absolute paths of the files the renderers read and write
 scripts/fixtures/github.json   recorded GitHub API response for tests and previews
-scripts/normalize-paper-figures.py  places every paper figure on one 16:9 canvas before it is embedded
+scripts/normalize-paper-figures.py  trims the white border of every paper figure and copies the figures to the two sites
 scenes/hero.js, planet.js      the two three.js scenes, driven by scenes/render.mjs in headless Chromium
 scenes/lib/island/             the island of the hero scene: terrain, road, vegetation, lighthouse, foam, mist, birds
 scenes/lib/sky/                day and night skies: dome, stars, aurora, clouds, lights, shooting stars
