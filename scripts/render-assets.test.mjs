@@ -57,7 +57,8 @@ describe("static assets", () => {
     for (const [name, svg] of Object.entries(files)) {
       assertWellFormed(svg, name)
       assertSelfContained(svg, name)
-      assert.ok(svg.includes("<animate"), `${name} should be animated`)
+      // A paper thumbnail is a still figure with a flat badge; every other card moves.
+      if (!name.startsWith("papers/")) assert.ok(svg.includes("<animate"), `${name} should be animated`)
     }
   })
 
